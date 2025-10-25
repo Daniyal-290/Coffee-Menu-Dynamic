@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Espresso",
+    "price": 2.50,
+    "description": "A concentrated coffee beverage brewed by forcing hot water under pressure through finely-ground coffee beans."
+  },
+  {
+    "name": "Latte",
+    "price": 4.00,
+    "description": "A coffee drink made with espresso and steamed milk, topped with a light layer of foam."
+  },
+  {
+    "name": "Cappuccino",
+    "price": 3.75,
+    "description": "An espresso-based coffee drink that originated in Italy, prepared with steamed milk foam."
+  },
+  {
+    "name": "Americano",
+    "price": 3.00,
+    "description": "A style of coffee prepared by brewing espresso with added hot water, giving it a similar strength to drip coffee."
+  },
+  {
+    "name": "Mocha",
+    "price": 4.50,
+    "description": "A chocolate-flavoured variant of a caffè latte, often containing chocolate syrup or powder."
+  }
+]
